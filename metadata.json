@@ -1,0 +1,4 @@
+{
+  "name": "TaskMaster Pro",
+  "description": "A sophisticated task management application with user authentication, task CRUD operations, and a sleek UI. Powered by React, Redux, Supabase, and Tailwind CSS."
+}
